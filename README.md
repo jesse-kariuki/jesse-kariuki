@@ -4,16 +4,16 @@
  **Backend-Focused Engineer**  
  **Devoted Christian**
  
-📍 Kenya  
+
 
 ---
+## Hackathons
+- **Pesalink Fintech Hackathon** - Champion
+- **Africa's Talking Transportation Hackathon** - Runner's Up
 
-## 🚀 About Me
-
-
-- 🔐 Interested in authentication systems, secure APIs, and backend architecture  
-- 💳 Currently exploring fintech integrations  
-- 🌱 Continuously improving my knowledge in distributed systems and clean architecture  
+##  About Me
+-  Interested in machine learning and design of high-performance systems 
+-  Continuously improving my knowledge in distributed systems and clean architecture  
  
 ---
 
